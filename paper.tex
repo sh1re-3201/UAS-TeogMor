@@ -1,0 +1,79 @@
+%======================== Makalah Teologi Moral Katolik ========================%
+% Kompilasi: latexmk -lualatex paper.tex   (LuaLaTeX + biber)
+\documentclass[12pt,a4paper]{article}
+
+%============================ Bahasa & Font ===================================%
+\usepackage[english,indonesian]{babel}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+
+%============================ Tata Letak ======================================%
+\usepackage[a4paper,margin=3cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{indentfirst}
+\setlength{\parindent}{1.25cm}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage[labelfont=bf,labelsep=period]{caption}
+
+%============================ Judul Bagian ====================================%
+\usepackage{titlesec}
+\titleformat{\section}{\normalsize\bfseries}{\thesection.}{0.5em}{\MakeUppercase}
+\titlespacing*{\section}{0pt}{1.5ex}{0.5ex}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.5em}{}
+\titlespacing*{\subsection}{0pt}{1ex}{0.25ex}
+
+%============================ Catatan Kaki ====================================%
+% Catatan kaki dengan spasi tunggal agar tidak memakan halaman
+\usepackage[hang,flushmargin]{footmisc}
+\renewcommand{\footnotelayout}{\setstretch{1}}
+
+%============================ Sitasi (catatan kaki) ===========================%
+% Gunakan \footcite{kunci} atau \footcite[hlm.]{kunci}
+% Sitasi pertama ditulis lengkap; berikutnya otomatis Ibid. / op. cit.
+\usepackage{csquotes}
+\DeclareQuoteAlias{english}{indonesian} % tanda kutip “...” untuk bahasa Indonesia
+\usepackage[
+	backend=biber,
+	style=verbose-trad2,
+	ibidtracker=constrict,
+	dashed=false
+]{biblatex}
+\DeclareLanguageMapping{indonesian}{indonesian} % strings dari indonesian.lbx
+\addbibresource{referensi.bib}
+
+\usepackage[hidelinks]{hyperref}
+
+%============================ Identitas =======================================%
+\newcommand{\judul}{Algoritma Tanpa Wajah: Martabat Pekerja dan Fenomena PHK Massal di Era Kecerdasan Buatan dalam Terang Ajaran Sosial Gereja}
+\newcommand{\penulis}{Anugrah Frumensius Gansalangi}
+\newcommand{\nim}{235314091}
+\newcommand{\matakuliah}{Teologi Moral}
+\newcommand{\dosen}{Yohanes Mian Lamen S.Pd., M.Pd.}
+
+%============================ Dokumen =========================================%
+\begin{document}
+
+\begin{center}
+	{\large\bfseries \judul\par}
+	\vspace{1em}
+	\begin{singlespace}
+		\penulis\ (\nim)\\
+		Program Studi Informatika, Fakultas Sains dan Teknologi\\
+		Universitas Sanata Dharma, Yogyakarta\\[0.5em]
+		Tugas Akhir Mata Kuliah \matakuliah\\
+		Dosen Pengampu: \dosen
+	\end{singlespace}
+\end{center}
+\vspace{1em}
+
+\input{Makalah/1_pendahuluan}
+\input{Makalah/2_kerangka_teologis}
+\input{Makalah/3_pembahasan}
+\input{Makalah/4_relevansi}
+\input{Makalah/5_kesimpulan}
+
+\printbibliography[title={Daftar Pustaka}]
+
+\end{document}
