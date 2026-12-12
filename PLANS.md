@@ -20,7 +20,7 @@
 
 ### A. Dokumen Magisterium & Ajaran Sosial Gereja
 1. `rerumnovarum` — Paus Leo XIII, *Rerum Novarum* (1891; SDG No. 42, Dokpen KWI, 2022) [`Docs/eBoook-DG-42-RERUM-NOVARUM.md`]
-2. `laboremexercens` — Paus Yohanes Paulus II, *Laborem Exercens* (1981) [`Docs/laborem_exercens_EN.md`]
+2. `laboremexercens` — Paus Yohanes Paulus II, *Laborem Exercens* (14 September 1981; no. 1–27) [`Docs/laborem_exercens_EN.md`]
 3. `antiquaetnova` — Dikasteri untuk Ajaran Iman & Dikasteri untuk Kebudayaan dan Pendidikan, *Antiqua et Nova* (2025; Dokpen KWI, 2025) [`Docs/SDG_ANTIQUA_ET_NOVA.md`]
 4. `leoxiv2026comms` — Paus Leo XIV, *Preserving Human Voices and Faces* (Pesan Hari Komunikasi Sosial Sedunia ke-60, 24 Januari 2026) [`Docs/60th_world_day_of_social_communications_pope_leo_XIV_message.md`]
 5. `magnificahumanitas` — Paus Leo XIV, *Magnifica Humanitas* (15 Mei 2026; SDG No. 156, Dokpen KWI, 2026) [`Docs/SDG 156 Magnifica Humanitas [e-Book].md`]
@@ -53,21 +53,22 @@
   - Pribadi manusia sebagai wajah (*prósōpon*) dan suara (*persona*) yang kudus dan berakar pada perjumpaan relasional (`leoxiv2026comms`; `magnificahumanitas` no. 233).
 - **2.2 Kerja dan Pekerja dalam Ajaran Sosial Gereja** (2 paragraf):
   - Larangan memperlakukan pekerja sebagai sekadar alat pencari laba atau sumber daya; sifat *pribadi* dan *perlu* dari kerja (`rerumnovarum` no. 1–2, 17, 43–45).
-  - Prioritas kerja subjektif manusia di atas modal dan teknologi serta pengangguran massal sebagai bencana sosial (`laboremexercens`; dilanjutkan dalam `antiquaetnova` no. 68–70 dan `magnificahumanitas` no. 30, 37, 43, 148–156).
+  - Keunggulan **dimensi subjektif kerja** atas dimensi objektif ("kerja untuk manusia, bukan manusia untuk kerja"; `laboremexercens` no. 6), penolakan **ekonomisme materialistis** yang mereduksi pekerja menjadi komoditas atau instrumen produksi (`laboremexercens` no. 7, 13, 15), serta prinsip **prioritas kerja atas modal**—termasuk mesin dan komputer yang merupakan buah akumulasi kerja manusia sehingga wajib menjadi sekutu pekerja, bukan "musuh" yang menggusur atau memperbudaknya (`laboremexercens` no. 5, 12–13; dilanjutkan dalam `antiquaetnova` no. 68–70 dan `magnificahumanitas` no. 30, 37, 43, 148–150).
+  - Tanggung jawab pemberi kerja langsung maupun **pemberi kerja tidak langsung** (*indirect employer*: negara, korporasi multinasional, kebijakan sosial-ekonomi) untuk menolak kriteria laba maksimum semata dan melawan pengangguran—termasuk pada pekerja terampil/intelektual dan kaum muda terdidik—sebagai keburukan moral dan **bencana sosial** (`laboremexercens` no. 1, 8, 16–18; `magnificahumanitas` no. 151–156).
 - **2.3 Pandangan Gereja tentang Kecerdasan Buatan** (1–2 paragraf):
   - Kritik atas paradigma teknokratis, "sindrom Babel", dan "reduksionisme digital" yang memeras misteri pribadi menjadi data (`antiquaetnova` no. 30–32, 54, 94, 112; `magnificahumanitas` no. 10, 92).
   - Ketidaknetralan moral teknologi; hanya manusia yang merupakan agen moral berhati nurani sehingga tanggung jawab keputusan tidak pernah dapat dialihkan kepada mesin (`antiquaetnova` no. 39, 44–47, 111; `magnificahumanitas` no. 99, 102–105, 111).
 
 ### Bagian 3: Pembahasan (`Makalah/3_pembahasan.tex` — Target ±2 halaman / ±850–950 kata)
 - **3.1 Dari Pribadi Menjadi Angka** (2 paragraf):
-  - ADM ketenagakerjaan menilai pekerja lewat korelasi statistik populasi yang tidak andal di tingkat individu dan mengabaikan agensi bebas serta kemampuan manusia untuk berubah (`raso2018ai`, hlm. 11, 18, 22, 44–45; `mcgregor2019ihrl`, hlm. 316–317, 337–338; `abrusci2023questionable`, hlm. 118–120, 127–128).
+  - ADM ketenagakerjaan menilai pekerja lewat korelasi statistik populasi yang tidak andal di tingkat individu dan mengabaikan agensi bebas serta kemampuan manusia untuk berubah (`raso2018ai`, hlm. 11, 18, 22, 44–45; `mcgregor2019ihrl`, hlm. 316–317, 337–338; `abrusci2023questionable`, hlm. 118–120, 127–128), mengulangi kesalahan kapitalisme awal dan ekonomisme materialistis yang memperlakukan manusia sekadar sebagai "angkatan kerja" impersonal atau sekrup dalam mesin raksasa (`laboremexercens` no. 6–7, 13, 15).
   - Kritik informatika terhadap *formal algorithmic fairness*: optimasi metrik matematis terisolasi memberi selubung objektivitas semu (*veneer of objectivity*) sembari melanggengkan ketimpangan kuasa korporasi (`green2022escaping`, hlm. 3–6, 12–16, 23; `magnificahumanitas` no. 10, 51, 104).
 - **3.2 Algoritma Tanpa Wajah: Jarak antara Pimpinan dan Pekerja** (2 paragraf):
   - Algoritma memutus perjumpaan tatap muka, empati, solidaritas, dan *"martabat untuk didengarkan"* (*the dignity of being heard*) antara pimpinan dan pekerja (`fikfak2025automating`, hlm. 89; `abrusci2023questionable`, hlm. 119, 139–140; `antiquaetnova` no. 58, 65; `leoxiv2026comms`).
-  - Dalam logika kapitalistik yang memindahkan nilai tambah dari buruh ke pemilik modal (`aisafety2026`, hlm. 86–87), pekerja tanpa wajah direduksi menjadi "biaya kemanusiaan yang harus dipotong" (`antiquaetnova` no. 68), melahirkan gelombang PHK massal dan penyingkiran pekerja muda yang merusak tatanan sosial (`aiindex2026`, hlm. 142, 221–225; `magnificahumanitas` no. 151–156, 166).
+  - Dalam logika kapitalistik yang memindahkan nilai tambah dari buruh ke pemilik modal (`aisafety2026`, hlm. 86–87), komputer dan algoritma—yang sejatinya hanyalah modal hasil kerja manusia—dibalik menjadi "subjek impersonal" yang mendominasi pekerja (`laboremexercens` no. 5, 12–13). Pekerja tanpa wajah direduksi menjadi "biaya kemanusiaan yang harus dipotong" (`antiquaetnova` no. 68), melahirkan gelombang PHK massal pada pekerja terampil maupun kaum muda terdidik yang merusak tatanan sosial (`aiindex2026`, hlm. 142, 221–225; `laboremexercens` no. 1, 8, 18; `magnificahumanitas` no. 151–156, 166).
 - **3.3 Kaburnya Tanggung Jawab Moral** (2 paragraf):
   - Kegagalan pengawasan *human-in-the-loop* akibat *automation bias*, praktik *rubber-stamping*, ketakutan manajer melawan rekomendasi komputer, dan pemakaian algoritma sebagai *moral buffer* (penyangga moral) yang menumpulkan rasa tanggung jawab pribadi (`fikfak2025automating`, hlm. 107–111; `abrusci2023questionable`, hlm. 117; `mcgregor2019ihrl`, hlm. 339–341; `aisafety2026`, hlm. 91, 129).
-  - Ketertutupan model *black box* (skor transparansi FMTI turun ke 40/100; `aiindex2026`, hlm. 163–164) membuat ketidakadilan berlangsung "dalam keheningan" (`magnificahumanitas` no. 103). Dalam terang Teologi Moral Katolik dan HAM, pendelegasian keputusan ke algoritma justru memperberat tanggung jawab moral dan hukum sepanjang siklus hidup sistem—baik bagi pimpinan korporasi maupun pengembang informatika (`antiquaetnova` no. 39, 44–46, 111; `magnificahumanitas` no. 104–105, 111; `mcgregor2019ihrl`, hlm. 333–334, 341–342; `green2022escaping`, hlm. 21–23).
+  - Ketertutupan model *black box* (skor transparansi FMTI turun ke 40/100; `aiindex2026`, hlm. 163–164) membuat ketidakadilan berlangsung "dalam keheningan" (`magnificahumanitas` no. 103). Dalam terang Teologi Moral Katolik dan HAM, di balik modal dan sistem teknis selalu berdiri manusia nyata—baik pemberi kerja langsung, pemberi kerja tidak langsung, maupun pengembang informatika—yang tanggung jawab moral dan hukumnya justru semakin berat sepanjang siklus hidup sistem (`laboremexercens` no. 14, 16–17; `antiquaetnova` no. 39, 44–46, 111; `magnificahumanitas` no. 104–105, 111; `mcgregor2019ihrl`, hlm. 333–334, 341–342; `green2022escaping`, hlm. 21–23).
 
 ### Bagian 4: Relevansi (`Makalah/4_relevansi.tex` — Target ±0,5 halaman / ±200–250 kata)
 - *Diisi sendiri oleh penulis.*
@@ -83,7 +84,7 @@
 
 ## 5. Tahapan Kerja Bertahap (Step-by-Step Review)
 *Setiap tahap wajib diajukan drafnya terlebih dahulu dan mendapat persetujuan eksplisit sebelum ditulis ke berkas:*
-- [ ] **Tahap 1:** Mempelajari bagian relevan `Docs/laborem_exercens_EN.md` dan menyusun `referensi.bib` (12 sumber `Docs/`).
+- [x] **Tahap 1:** Mempelajari bagian relevan `Docs/laborem_exercens_EN.md` dan menyusun `referensi.bib` (12 sumber `Docs/`).
 - [ ] **Tahap 2:** Menyusun draf `Makalah/1_pendahuluan.tex` (±1 hlm.).
 - [ ] **Tahap 3:** Menyusun draf `Makalah/2_kerangka_teologis.tex` (±1,5 hlm.).
 - [ ] **Tahap 4:** Menyusun draf `Makalah/3_pembahasan.tex` (±2 hlm.).

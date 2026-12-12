@@ -1,34 +1,143 @@
 % ======================== Daftar Pustaka ========================
-% Sitasi di teks: \footcite{kunci} atau \footcite[hlm. 12]{kunci}
-% Dokumen Gereja: gunakan nomor artikel, mis. \footcite[art. 15]{antiquaetnova}
-%
-% Contoh format (hapus tanda % untuk mengaktifkan):
-%
-% @book{antiquaetnova,
-%   author    = {{Dikasteri untuk Ajaran Iman} and {Dikasteri untuk Kebudayaan dan Pendidikan}},
-%   title     = {Antiqua et Nova: Catatan tentang Hubungan antara Kecerdasan Buatan dan Kecerdasan Manusia},
-%   series    = {Seri Dokumen Gerejawi},
-%   publisher = {Departemen Dokumentasi dan Penerangan KWI},
-%   location  = {Jakarta},
-%   year      = {2025},
-%   shorttitle = {Antiqua et Nova},
-% }
-%
-% @article{contohjurnal,
-%   author  = {Nama Belakang, Nama Depan},
-%   title   = {Judul Artikel},
-%   journal = {Nama Jurnal},
-%   volume  = {1},
-%   number  = {1},
-%   pages   = {1--10},
-%   year    = {2025},
-% }
-%
-% @online{contohberita,
-%   author  = {Nama Penulis},
-%   title   = {Judul Berita},
-%   organization = {Nama Media},
-%   year    = {2025},
-%   url     = {https://...},
-%   urldate = {2026-12-12},
-% }
+% Seluruh sumber berasal dari direktori Docs/
+% Sitasi di teks:
+%   - Dokumen Gereja : \footcite[no. 103]{magnificahumanitas}
+%   - Buku/Artikel   : \footcite[108]{fikfak2025automating} (otomatis mencetak "hlm. 108")
+
+% ---------------- A. Dokumen Magisterium & ASG ------------------
+
+@book{rerumnovarum,
+  author     = {{Paus Leo XIII}},
+  title      = {Rerum Novarum: Ensiklik tentang Keadaan Kaum Buruh},
+  series     = {Seri Dokumen Gerejawi},
+  number     = {42},
+  publisher  = {Departemen Dokumentasi dan Penerangan KWI},
+  location   = {Jakarta},
+  year       = {2022},
+  shorttitle = {Rerum Novarum},
+}
+
+@book{laboremexercens,
+  author     = {{Paus Yohanes Paulus II}},
+  title      = {Laborem Exercens: Encyclical Letter on Human Work},
+  publisher  = {Libreria Editrice Vaticana},
+  location   = {Kota Vatikan},
+  year       = {1981},
+  shorttitle = {Laborem Exercens},
+}
+
+@book{antiquaetnova,
+  author     = {{Dikasteri untuk Ajaran Iman} and {Dikasteri untuk Kebudayaan dan Pendidikan}},
+  title      = {Antiqua et Nova: Catatan tentang Hubungan antara Kecerdasan Buatan dan Kecerdasan Manusia},
+  series     = {Seri Dokumen Gerejawi},
+  publisher  = {Departemen Dokumentasi dan Penerangan KWI},
+  location   = {Jakarta},
+  year       = {2025},
+  shorttitle = {Antiqua et Nova},
+}
+
+@book{leoxiv2026comms,
+  author     = {{Paus Leo XIV}},
+  title      = {Preserving Human Voices and Faces: Message for the 60th World Day of Social Communications},
+  publisher  = {Libreria Editrice Vaticana},
+  location   = {Kota Vatikan},
+  year       = {2026},
+  shorttitle = {Preserving Human Voices and Faces},
+}
+
+@book{magnificahumanitas,
+  author     = {{Paus Leo XIV}},
+  title      = {Magnifica Humanitas: Ensiklik tentang Perlindungan Martabat Manusia di Zaman Kecerdasan Buatan},
+  series     = {Seri Dokumen Gerejawi},
+  number     = {156},
+  publisher  = {Departemen Dokumentasi dan Penerangan KWI},
+  location   = {Jakarta},
+  year       = {2026},
+  shorttitle = {Magnifica Humanitas},
+}
+
+% ------------ B. Laporan Empiris & Keamanan AI 2026 -------------
+
+@report{aiindex2026,
+  author      = {Sajadieh, Sha and Fattorini, Loredana and Perrault, Raymond and Gil, Yolanda and others},
+  title       = {The AI Index 2026 Annual Report},
+  type        = {Laporan Tahunan},
+  institution = {Institute for Human-Centered Artificial Intelligence, Stanford University},
+  location    = {Stanford, CA},
+  year        = {2026},
+  doi         = {10.48550/arXiv.2606.15708},
+  shorttitle  = {AI Index 2026},
+}
+
+@techreport{aisafety2026,
+  author      = {Bengio, Yoshua and Clare, Stephen and Prunkl, Carina and others},
+  title       = {International AI Safety Report 2026},
+  number      = {DSIT 2026/001},
+  institution = {Department for Science, Innovation and Technology},
+  location    = {London},
+  year        = {2026},
+  url         = {https://internationalaisafetyreport.org},
+  shorttitle  = {International AI Safety Report 2026},
+}
+
+% ------ C. Literatur Hukum HAM, Etika Algoritma, & Informatika ---
+
+@report{raso2018ai,
+  author      = {Raso, Filippo A. and Hilligoss, Hannah and Krishnamurthy, Vivek and Bavitz, Christopher and Kim, Levin},
+  title       = {Artificial Intelligence \& Human Rights: Opportunities \& Risks},
+  type        = {Laporan Riset},
+  number      = {2018-6},
+  institution = {Berkman Klein Center for Internet \& Society, Harvard University},
+  location    = {Cambridge, MA},
+  year        = {2018},
+  doi         = {10.2139/ssrn.3259344},
+  shorttitle  = {Artificial Intelligence \& Human Rights},
+}
+
+@article{mcgregor2019ihrl,
+  author     = {McGregor, Lorna and Murray, Daragh and Ng, Vivian},
+  title      = {International Human Rights Law as a Framework for Algorithmic Accountability},
+  journal    = {International and Comparative Law Quarterly},
+  volume     = {68},
+  number     = {2},
+  pages      = {309--343},
+  year       = {2019},
+  doi        = {10.1017/S0020589319000046},
+  shorttitle = {International Human Rights Law},
+}
+
+@article{green2022escaping,
+  author     = {Green, Ben},
+  title      = {Escaping the Impossibility of Fairness: From Formal to Substantive Algorithmic Fairness},
+  journal    = {Philosophy \& Technology},
+  volume     = {35},
+  number     = {4},
+  pages      = {1--32},
+  year       = {2022},
+  doi        = {10.1007/s13347-022-00584-6},
+  shorttitle = {Escaping the Impossibility of Fairness},
+}
+
+@article{abrusci2023questionable,
+  author     = {Abrusci, Elena and Mackenzie-Gray Scott, Richard},
+  title      = {The Questionable Necessity of a New Human Right Against Being Subject to Automated Decision-Making},
+  journal    = {International Journal of Law and Information Technology},
+  volume     = {31},
+  number     = {2},
+  pages      = {114--143},
+  year       = {2023},
+  doi        = {10.1093/ijlit/eaad013},
+  shorttitle = {The Questionable Necessity of a New Human Right},
+}
+
+@article{fikfak2025automating,
+  author     = {Fikfak, Veronika and Helfer, Laurence R.},
+  title      = {Automating International Human Rights Adjudication},
+  journal    = {Michigan Journal of International Law},
+  volume     = {46},
+  number     = {1},
+  pages      = {69--120},
+  year       = {2025},
+  doi        = {10.36642/mjil.46.1.automating},
+  shorttitle = {Automating International Human Rights Adjudication},
+}
